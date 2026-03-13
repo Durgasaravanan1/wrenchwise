@@ -3,7 +3,7 @@ import './App.css'
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import ScrollToTop from './components/ui/scroll-top';
 import { WhatsAppChat } from './components/ui/whatsup-chat';
-import GoogleAnalytics from './components/GoogleAnalytics/GoogleAnalytics';
+import GoogleAnalytics from './components/GoogleAnalytics/GoogleAnalytics';             
 // Import critical components directly
 import { Header } from './components/header/header';
 import { Footer } from './components/footer/footer';

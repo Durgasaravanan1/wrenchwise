@@ -44,8 +44,8 @@ export default function StayUpdatedCard() {
 
     try {
       const response = await axios.post(
-        // "https://wrenchwisefinal.onrender.com//api/brevo/coming-updates",
-        "https://wrenchwisefinal.onrender.com//api/brevo/coming-updates",
+        // "http://localhost:5000//api/brevo/coming-updates",
+        "http://localhost:5000//api/brevo/coming-updates",
         { email: data.email },
         { headers: { "Content-Type": "application/json" } }
       );

@@ -27,9 +27,9 @@ export default function Form() {
     try {
       setLoading(true);
       const response = await fetch(
-        "https://wrenchwisefinal.onrender.com/api/thermalbootcamp-register",
+        "http://localhost:5000/api/thermalbootcamp-register",
         //  🔥 change in production
-        // "https://wrenchwisefinal.onrender.com/api/thermalbootcamp-register",
+        // "http://localhost:5000/api/thermalbootcamp-register",
         {
           method: "POST",
           headers: {

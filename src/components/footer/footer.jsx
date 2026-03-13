@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Linkedin, Instagram, Youtube, Twitter, Facebook } from "lucide-react";
-import Logo from '../../assets/logo.png';
+import logos from '../../assets/logos.png';
 import './footer.css'
 export function Footer() {
   return (
@@ -11,7 +11,7 @@ export function Footer() {
           <div className="h-auto flex flex-col">
             <div className="flex items-center space-x-3 mb-4">
               <img
-                src={Logo}
+                src={logos}
                 alt="Wrench Wise"
                 width={250}
                 height={200}

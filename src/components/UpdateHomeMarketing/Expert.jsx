@@ -533,7 +533,7 @@ const experts = [
   {
     name: "Siddhartha",
     role: "Technical Expert - CFD",
-    experience: "4+ years",
+    experience: "5+ years",
     image: Expert3,
     description:
       "Our mechanical curriculum blends core engineering theory with hands-on CAD, structural analysis, and fluid dynamics Interactive CAD, CAE, and CFD interview prep helps you gain a strong edge in your job search..",

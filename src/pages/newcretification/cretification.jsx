@@ -51,7 +51,7 @@ export default function CertificateGenerator() {
   const fetchEmailTemplates = async () => {
     setIsLoadingTemplates(true)
     try {
-      const response = await fetch('https://wrenchwisefinal.onrender.com//api/mail-template')
+      const response = await fetch('http://localhost:5000//api/mail-template')
       const data = await response.json()
       
       if (data.success) {
@@ -400,7 +400,7 @@ Mike Johnson`
           // Check if participant has email
           if (participant.email) {
             // Send email with certificate
-            const response = await fetch('https://wrenchwisefinal.onrender.com//api/certificates/send', {
+            const response = await fetch('http://localhost:5000//api/certificates/send', {
               method: 'POST',
               headers: {
                 'Content-Type': 'application/json',

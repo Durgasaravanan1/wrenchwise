@@ -5,9 +5,9 @@ import { FiDownload, FiCheck, FiAlertCircle } from "react-icons/fi";
 export default function CSERegisterview() {
     const [isDownloading, setIsDownloading] = useState(false);
     const [downloadStatus, setDownloadStatus] = useState(null); // 'success', 'error', null
-    // const api = "https://wrenchwisefinal.onrender.com//api/brevo/webinars/export/csv";
-    const api = "https://wrenchwisefinal.onrender.com//api/aiwebinar/export/aiwebinars"
-    // const api = "https://wrenchwisefinal.onrender.com//api/aiwebinar/export/aiwebinars"
+    // const api = "http://localhost:5000//api/brevo/webinars/export/csv";
+    const api = "http://localhost:5000//api/aiwebinar/export/aiwebinars"
+    // const api = "http://localhost:5000//api/aiwebinar/export/aiwebinars"
     // const api = ""
     const downloadCSV = async () => {
         setIsDownloading(true);

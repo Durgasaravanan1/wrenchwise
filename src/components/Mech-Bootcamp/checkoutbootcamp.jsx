@@ -11,7 +11,7 @@
 
 // // Vite uses import.meta.env
 // const RAZORPAY_KEY = import.meta.env.VITE_RAZORPAY_KEY;
-// const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "https://wrenchwisefinal.onrender.com/";
+// const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:5000/";
 
 // export default function MechBootcampCheckoutPage() {
 //   const [formData, setFormData] = useState({
@@ -456,7 +456,7 @@ import Confetti from "react-confetti";
 
 // Vite uses import.meta.env
 const RAZORPAY_KEY = import.meta.env.VITE_RAZORPAY_KEY;
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "https://wrenchwisefinal.onrender.com/";
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://localhost:5000/";
 
 export default function MechBootcampCheckoutPage() {
   const [formData, setFormData] = useState({

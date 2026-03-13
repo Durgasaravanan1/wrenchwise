@@ -157,7 +157,7 @@ export default function ContactPage() {
       setFormData(submitData);
 
       const response = await axios.post(
-        "https://wrenchwisefinal.onrender.com//api/brevo/send-email",
+        "http://localhost:5000//api/brevo/send-email",
         { payload: submitData }
       );
 

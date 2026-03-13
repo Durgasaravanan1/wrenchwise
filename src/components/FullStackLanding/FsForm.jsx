@@ -33,7 +33,7 @@
 // //       setLoading(true);
 
 // //       const res = await fetch(
-// //         "https://wrenchwisefinal.onrender.com/",
+// //         "http://localhost:5000/",
 // //         {
 // //           method: "POST",
 // //           headers: {
@@ -285,7 +285,7 @@
 //       setLoading(true);
 
 //       const res = await fetch(
-//         "https://wrenchwisefinal.onrender.com/",
+//         "http://localhost:5000/",
 //         {
 //           method: "POST",
 //           headers: {
@@ -525,7 +525,7 @@ export default function FSForm({ onClose }) {
       setLoading(true);
 
       const res = await fetch(
-        "https://wrenchwisefinal.onrender.com//api/fs-checkout",
+        "http://localhost:5000//api/fs-checkout",
         {
           method: "POST",
           headers: {

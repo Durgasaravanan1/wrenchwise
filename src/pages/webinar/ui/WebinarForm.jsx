@@ -52,7 +52,7 @@
 //     setIsSubmitting(true);
 
 //     try {
-//       await axios.post("https://wrenchwisefinal.onrender.com//api/brevo/webinar", {
+//       await axios.post("http://localhost:5000//api/brevo/webinar", {
 //         ...data,
 //         type: "bootcamp-registration",
 //         timestamp: new Date().toISOString(),
@@ -145,8 +145,8 @@ export default function WebinarRegisterPopup({
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   // ✅ Use env if available, fallback to Render base
-  const API_BASE ="https://wrenchwisefinal.onrender.com/";
-  // const API_BASE="https://wrenchwisefinal.onrender.com/"
+  const API_BASE ="http://localhost:5000/";
+  // const API_BASE="http://localhost:5000/"
   const ENDPOINT = `${API_BASE}/api/aiwebinar/aiwebinar-email`;
 
   const {

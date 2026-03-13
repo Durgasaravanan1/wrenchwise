@@ -88,8 +88,8 @@ export default function FreeWebinarPage() {
             console.log("Sending data:", formData);
 
             const response = await axios.post(
-                // "https://wrenchwisefinal.onrender.com//freewebinar/freewebinar-email",
-                "https://wrenchwisefinal.onrender.com//freewebinar/freewebinar-email",
+                // "http://localhost:5000//freewebinar/freewebinar-email",
+                "http://localhost:5000//freewebinar/freewebinar-email",
                 formData,
                 {
                     headers: {

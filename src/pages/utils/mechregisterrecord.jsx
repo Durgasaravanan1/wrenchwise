@@ -5,8 +5,8 @@ import { FiDownload, FiCheck, FiAlertCircle } from "react-icons/fi";
 export default function MechRegisterview() {
     const [isDownloading, setIsDownloading] = useState(false);
     const [downloadStatus, setDownloadStatus] = useState(null); // 'success', 'error', null
-    // const api = "https://wrenchwisefinal.onrender.com//freewebinar/export/webinars";
-    const api = "https://wrenchwisefinal.onrender.com//freewebinar/export/webinars"
+    // const api = "http://localhost:5000//freewebinar/export/webinars";
+    const api = "http://localhost:5000//freewebinar/export/webinars"
     const downloadCSV = async () => {
         setIsDownloading(true);
         setDownloadStatus(null);

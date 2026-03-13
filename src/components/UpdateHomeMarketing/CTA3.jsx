@@ -115,7 +115,7 @@ export default function CTA3() {
   };
 
   return (
-    <section className="relative overflow-hidden py-16 px-4 bg-gradient-to-br from-emerald-100 via-emerald-50 to-cyan-100">
+    <section className="relative overflow-hidden py-10 px-4 bg-gradient-to-br from-emerald-100 via-emerald-50 to-cyan-100">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 w-96 h-96 bg-emerald-300 rounded-full mix-blend-multiply filter blur-2xl opacity-80 animate-blob"></div>

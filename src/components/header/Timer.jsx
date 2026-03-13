@@ -16,7 +16,7 @@ const Timer = () => {
 
     // Send trigger to backend
     try {
-      const response = await axios.post('https://wrenchwisefinal.onrender.com//api/timer/trigger', {
+      const response = await axios.post('http://localhost:5000//api/timer/trigger', {
         triggerCount: triggerCount + 1,
         triggerTime: triggerTime
       });
